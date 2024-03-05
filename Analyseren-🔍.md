@@ -20,6 +20,8 @@ De focus van dit project ligt op het toevoegen van scores aan aangepaste punten 
 
 4. **Als Gebruiker wil ik aangepaste lijsten van huizen kunnen maken die ik vervolgens kan delen met andere gebruikers, zodat we samen en op een asynchrone manier huizen kunnen goedkeuren of afwijzen.**
 
+### Opdracht visualiseren
+Tijdens de briefing hebben we een overzicht gemaakt van hoe de nieuwe website er ongeveer uit moet zien en hoe gebruikers erdoorheen zullen navigeren. We hebben scetsen gemaakt om de structuur van de paginas te bepalen en maakten een simpele wireflow. Hierin hebben we specifieke datagegevens vastgesteld en de plaatsing ervan geschetst. Dit heeft me een duidelijk overzicht en startpunt gegeven voor het bouw en ontwerp proces.
 
 > Debriefing 04/03/2024
 ### Debriefing resultaten
