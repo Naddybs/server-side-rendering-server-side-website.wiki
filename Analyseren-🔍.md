@@ -38,10 +38,10 @@ _De gebruiker kan een aangepaste lijst maken en voegt huizen vanuit de bewaarde 
 
 ### Debriefing resultaten
 
-1. **Saved houses pagina:**De Gebruiker navigeert naar de bewarde huizen pagina en ziet een overzicht van alle opgeslagen huizen. Elk huis moet weergegeven worden met belangrijke details zoals locatie prijs etc.
-2. **Detailpagina huizeninfo:**De gebruiker klikt op een specifiek huis om gedetaileerde informatie te bekijken. Deze pagina bevat uitgebreide details als, specificaties, kenmerken of opmerkingen van de gebruiker. hierbij kan de gebruiker beoordelingen en aangepaste punten toevoegen bewerken of verwijderen.
-3. **Aangepaste beoordelingspunten:**De gebruiker kan navieren naar een sectie voor aangepaste beoordelingspunten en notities toevoegen
-4. **Samenwerkingsopties:**De gebruiker kan een aangepaste lijst maken en voegt huizen vanuit de bewaarde huizen sectie toe. Deze lijst kan worden gedeeld met andere gebruikers (via link?). Gebruikers kunnen ook samenwerken door aangepaste beoordelingen toe te voegen en opmerkingen achter te laten bij elk huis in de gedeelde lijst.
+1. `Saved houses pagina:` De Gebruiker navigeert naar de bewarde huizen pagina en ziet een overzicht van alle opgeslagen huizen. Elk huis moet weergegeven worden met belangrijke details zoals locatie prijs etc.
+2.` Detailpagina huizeninfo:` De gebruiker klikt op een specifiek huis om gedetaileerde informatie te bekijken. Deze pagina bevat uitgebreide details als, specificaties, kenmerken of opmerkingen van de gebruiker. hierbij kan de gebruiker beoordelingen en aangepaste punten toevoegen bewerken of verwijderen.
+3. `Aangepaste beoordelingspunten:` De gebruiker kan navieren naar een sectie voor aangepaste beoordelingspunten en notities toevoegen
+4. `Samenwerkingsopties:` De gebruiker kan een aangepaste lijst maken en voegt huizen vanuit de bewaarde huizen sectie toe. Deze lijst kan worden gedeeld met andere gebruikers (via link?). Gebruikers kunnen ook samenwerken door aangepaste beoordelingen toe te voegen en opmerkingen achter te laten bij elk huis in de gedeelde lijst.
 
 
 
