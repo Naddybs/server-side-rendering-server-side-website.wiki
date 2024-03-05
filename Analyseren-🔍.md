@@ -13,8 +13,10 @@ De focus van dit project ligt op het toevoegen van scores aan aangepaste punten 
 
 ### User stories
 1. **Als Gebruiker wil ik al mijn opgeslagen huizen kunnen zien, zodat ik een algemene indruk kan krijgen van welke huizen mij interesseren.**
+<details>
 * Gebruiker navigeert naar de bewarde huizen pagina en ziet een overzicht van alle opgeslagen huizen
 * Elk huis moet weergegeven worden met belangrijke details zoals locatie prijs etc.
+</details>
 
 2. **Als Gebruiker wil ik alle details van een opgeslagen huis kunnen zien, zodat ik kan overwegen of het nog steeds een huis is dat ik in mijn favoriete huizenlijst wil houden.**
 * De gebruiker klikt op een specifiek huis om gedetaileerde informatie te bekijken.
