@@ -20,6 +20,7 @@ De focus van dit project ligt op het toevoegen van scores aan aangepaste punten 
 
 4. **Als Gebruiker wil ik aangepaste lijsten van huizen kunnen maken die ik vervolgens kan delen met andere gebruikers, zodat we samen en op een asynchrone manier huizen kunnen goedkeuren of afwijzen.**
 
+
 > Debriefing 04/03/2024
 ### Debriefing resultaten
 
@@ -30,6 +31,7 @@ De focus van dit project ligt op het toevoegen van scores aan aangepaste punten 
 
 ### Hoofddoel
 De bewaarde huizen pagina heeft potentie voor een betere gebruikerservsring. Het doel is om de pagina te herontweroen, zodat gebruikers aangepaste beoordelingspunten kunnen toevoegen, kunnen samenwerken met anderen bij het selecteren van huizen, en meer controle te hebben over hun favoriete huizen.
+
 
 ### Geplande aanpak: Terugkoppeling opdrachtgever
 
