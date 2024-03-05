@@ -4,7 +4,7 @@ _In de analysefase van het project heb ik me gefocust op de eisen en doelen van 
 ***
 
 # Project bij Funda: Redesign favorite houses section
-> Briefing
+> Briefing 04/03/2024
 
 Ik ben betrokken bij het redesignen van de 'bewaarde huizen' pagina op de Funda website. Het doel is om deze functie te verbeteren en een meer collaboratieve ervaring te bieden aan gebruikers die op zoek zijn naar een huis.
 
@@ -20,12 +20,18 @@ De focus van dit project ligt op het toevoegen van scores aan aangepaste punten 
 
 4. **Als Gebruiker wil ik aangepaste lijsten van huizen kunnen maken die ik vervolgens kan delen met andere gebruikers, zodat we samen en op een asynchrone manier huizen kunnen goedkeuren of afwijzen.**
 
+> Debriefing 04/03/2024
 ### Debriefing resultaten
 
 1. `Saved houses pagina:` De Gebruiker navigeert naar de bewarde huizen pagina en ziet een overzicht van alle opgeslagen huizen. Elk huis moet weergegeven worden met belangrijke details zoals locatie prijs etc.
 2. ` Detailpagina huizeninfo:` De gebruiker klikt op een specifiek huis om gedetaileerde informatie te bekijken. Deze pagina bevat uitgebreide details als, specificaties, kenmerken of opmerkingen van de gebruiker. hierbij kan de gebruiker beoordelingen en aangepaste punten toevoegen bewerken of verwijderen.
 3. `Aangepaste beoordelingspunten:` De gebruiker kan navieren naar een sectie voor aangepaste beoordelingspunten en notities toevoegen
 4. `Samenwerkingsopties:` De gebruiker kan een aangepaste lijst maken en voegt huizen vanuit de bewaarde huizen sectie toe. Deze lijst kan worden gedeeld met andere gebruikers (via link?). Gebruikers kunnen ook samenwerken door aangepaste beoordelingen toe te voegen en opmerkingen achter te laten bij elk huis in de gedeelde lijst.
+
+### Hoofddoel
+De bewaarde huizen pagina heeft potentie voor een betere gebruikerservsring. Het doel is om de pagina te herontweroen, zodat gebruikers aangepaste beoordelingspunten kunnen toevoegen, kunnen samenwerken met anderen bij het selecteren van huizen, en meer controle te hebben over hun favoriete huizen.
+
+### Geplande aanpak: Terugkoppeling opdrachtgever
 
 
 
