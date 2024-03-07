@@ -5,6 +5,7 @@
 
 
 ### Code conventies
+<details>
 `Inspringen;` 
 
 * het gebruik van consistente layout, en het inspringen van de code om de structuur ervan duidelijk te maken. Dus bijvoorbeeld 2 spaties om de code leesbaar te houden.
@@ -40,5 +41,5 @@
 <details><summary>voorbeeld toepassing</summary>
 .
 </details>
-
+</details>
 ***
