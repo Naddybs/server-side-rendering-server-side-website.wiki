@@ -57,7 +57,7 @@ Ejs is een tempate engine voor JavaScript en Node.js, waarmee je dynamische HTML
 
 Opzetten van een server:
 
-1. Express importeren
+`1. Express pakket importeren`
 Eerst importeer je het npm pakket genaamd express, om een webserver te maken.
 
 ```Server.js
