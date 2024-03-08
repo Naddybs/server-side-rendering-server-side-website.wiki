@@ -60,7 +60,7 @@ Opzetten van een server:
 1. Express importeren
 Eerst importeer je het npm pakket genaamd express, om een webserver te maken.
 
-```
+```Server.js
 // Dit is het startpunt van de server
 // Hierin importeer je de benodigde pakketten en definieer je de server
 
