@@ -59,7 +59,7 @@ Opzetten van een server:
 
 `1. Express pakket importeren`
 
-Eerst importeer je het npm pakket genaamd express, om een webserver te maken.
+Eerst importeer je het npm pakket genaamd express, om een webserver mee te maken en routes te kunnen definieren. De onderstaande code voegt alle benodigde functionaliteit toe aan je code.
 
 ```Server.js
 // Dit is het startpunt van de server
@@ -68,3 +68,5 @@ Eerst importeer je het npm pakket genaamd express, om een webserver te maken.
 // 1. Importeer het npm pakket express uit de node_modules map
 import express from 'express';
 ```
+2. Express applicatie maken
+Vervolgens maak je een nieuwe Express applicatie. 
