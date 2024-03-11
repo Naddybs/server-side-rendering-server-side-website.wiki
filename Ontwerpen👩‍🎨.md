@@ -7,4 +7,4 @@ Sitemaps helpen dus bij het identificeren waar de inhoud moet staan ​​en gev
 De onderlinge verbindingen helpen bij het verbeteren van de gebruikerservaring en het structureren van de paginas die je gaat bouwen.
 
 
-<img width="700" alt="Schermafbeelding 2024-03-11 om 11 47 24" src="https://github.com/Naddybs/server-side-rendering-server-side-website/assets/144009698/364d974a-e338-49f0-8060-c65bea6a8c96">
+<img width="452" alt="Schermafbeelding 2024-03-11 om 12 12 50" src="https://github.com/Naddybs/server-side-rendering-server-side-website/assets/144009698/307f4824-ccb4-4cdc-9648-16eb08e62891">
