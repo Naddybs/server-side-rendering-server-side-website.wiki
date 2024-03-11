@@ -11,6 +11,6 @@ De onderlinge verbindingen helpen bij het verbeteren van de gebruikerservaring e
 
 <img width="452" alt="Schermafbeelding 2024-03-11 om 12 12 50" src="https://github.com/Naddybs/server-side-rendering-server-side-website/assets/144009698/307f4824-ccb4-4cdc-9648-16eb08e62891">
 <img width="709" alt="Schermafbeelding 2024-03-11 om 12 17 12" src="https://github.com/Naddybs/server-side-rendering-server-side-website/assets/144009698/d5fc2902-32a1-47d1-9588-e2d6ba6b8aa8">
-<img width="158" alt="Schermafbeelding 2024-03-11 om 12 17 36" src="https://github.com/Naddybs/server-side-rendering-server-side-website/assets/144009698/d55dba60-57ae-4de7-a0f3-f7825204a74b">
+<img width="500" alt="Schermafbeelding 2024-03-11 om 12 17 36" src="https://github.com/Naddybs/server-side-rendering-server-side-website/assets/144009698/d55dba60-57ae-4de7-a0f3-f7825204a74b">
 
 
