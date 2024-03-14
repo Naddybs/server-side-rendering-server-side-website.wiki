@@ -97,6 +97,7 @@ app.listen(app.get('port'), function () {
 
 
 ***
+
 ### Instellen van de EJS template engine
 * Met deze code vertel je de server om EJS te gebruiken als de template engine. Dit houdt in dat je dynamische HTML paginas kan maken met gebruik van variabelen. 
 * Vervolgens specificeer je de map waarin de EJS bestanden worden opgeslagen. Je stelt dus in dat de server de bestanden met EJS code moet zoeken in de vieuws map van mijn project.
@@ -108,5 +109,18 @@ app.set('view engine', 'ejs')
 // De server zoekt de ejs bestanden in de views map
 app.set('views', './views')
 ```
+### Statische bestanden op de server
+Hiermee vertel je de server dat de public map gebruikt moet worden om statische bestanden, zoals css, JS en afbeeldingen te serveren. Dit maakt het mogelijk om deze bestanden direct te gebruiken in je HTML pagina's. Als een client bvb een css bestand wil ophalen kan de server dat direct uit de public map leveren.
+```Server.js
+// Hiermee zeg je dat de server de public map moet gebruiken voor statische bestanden
+// De public map bevat bestanden die je kunt gebruiken in de html pagina's
+app.use(express.static('public'))
+```
+### Index pagina renderen
+
+***
+
+### Data ophalen uit een API
+
 
 
