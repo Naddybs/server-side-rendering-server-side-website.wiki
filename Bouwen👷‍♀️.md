@@ -116,11 +116,22 @@ Hiermee vertel je de server dat de public map gebruikt moet worden om statische 
 // De public map bevat bestanden die je kunt gebruiken in de html pagina's
 app.use(express.static('public'))
 ```
-### Index pagina renderen
-
+### Index.ejs renderen (zonder data)
+Hiermee vertel je de server om de index.ejs pagina te renderen wanneer een gebruiker de hoofdpagina van je website bezoekt (/). 
+* Het res.render('index'); vertelt de server om de index.ejs pagina te vinden en te renderen. Deze pagina bevat Html code dat wordt gebruikt voor dynamisce inhoud.
+```Server.js
+// Hiermee render je de index.ejs pagina
+// De server stuurt de index.ejs pagina terug naar de client
+app.get('/', function (req, res) {
+    res.render('index');
+});
+```
 ***
 
 ### Data ophalen uit een API
+
+### Importeren van de fetch.json functie
+
 
 
 
