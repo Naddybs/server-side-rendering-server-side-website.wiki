@@ -91,8 +91,8 @@ app.listen(app.get('port'), function () {
 })
 ```
 ### De Express server starten via de terminal
-`npm install:` dit commando installeert alle pakketten die zijn gespecificeerd in je package.json bestand. Deze dingen omvatten ook onder andere het express pakket dat is geimporteerd om de server te bouwen
-`npm install express:`Dit commmando installeert het express pakket in je project.
-`npm start:` Dit commando start de server zoals gespecificeerd staat in het "start script" van je package.json bestand.
+* `npm install:` dit commando installeert alle pakketten die zijn gespecificeerd in je package.json bestand. Deze dingen omvatten ook onder andere het express pakket dat is geimporteerd om de server te bouwen
+* `npm install express:`Dit commmando installeert het express pakket in je project.
+* `npm start:` Dit commando start de server zoals gespecificeerd staat in het "start script" van je package.json bestand.
 
 
