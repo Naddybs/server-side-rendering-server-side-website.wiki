@@ -133,7 +133,11 @@ app.get('/', function (req, res) {
 ### Importeren van de fetch.json functie
 Hier importeer je de fetchjson functie it het fetch-json.js bestand, in de helpers map. Deze functie wordt gebruikt om date op te halen van een API en om te zetten naar een JSON object dat je kan gebruiken in je servercode.
 
-
+```Server.js
+// 7. Hiermee importeer je de fetchJson functie uit het fetch-json.js bestand
+// Deze functie haalt data op van een API en zet het om naar een json object
+import fetchJson from './helpers/fetch-json.js'
+```
 
 
 
