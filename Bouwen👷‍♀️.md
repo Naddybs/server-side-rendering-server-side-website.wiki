@@ -68,7 +68,8 @@ Eerst importeer je het npm pakket genaamd express, om een webserver mee te maken
 // 1. Importeer het npm pakket express uit de node_modules map
 import express from 'express';
 ```
-2. Express applicatie maken
+`2. Express applicatie maken`
+
 Vervolgens maak je een nieuwe Express applicatie. Hierin worden alle dingen geplaatst die nodig zijn om een website te bouwen.
 
 ```server.js
@@ -76,7 +77,8 @@ Vervolgens maak je een nieuwe Express applicatie. Hierin worden alle dingen gepl
 // Deze app is een object met een aantal methodes die je kunt gebruiken om een server te maken en routes te definiëren
 const app = express();
 ```
-3. Poort instellen
+`3. Poort instellen`
+
 Hiermee  stel je de poort in waarop de webserver zal luisteren. Het standaard poortnummer is 3000. De express app moet luisteren naar inkomende verzoeken op de opgegeven poort waarbij de server nu wordt gestart.
 ```Server.js
 
