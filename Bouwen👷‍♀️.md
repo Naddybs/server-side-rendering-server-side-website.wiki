@@ -96,3 +96,17 @@ app.listen(app.get('port'), function () {
 * `npm start:` Dit commando start de server zoals gespecificeerd staat in het "start script" van je package.json bestand. Dit script wordt ingesteld om het bestand te starten waarin je express servercode zich bevindt
 
 
+***
+### Instellen van de EJS template engine
+* Met deze code vertel je de server om EJS te gebruiken als de template engine. Dit houdt in dat je dynamische HTML paginas kan maken met gebruik van variabelen. 
+* Vervolgens specificeer je de map waarin de EJS bestanden worden opgeslagen. Je stelt dus in dat de server de bestanden met EJS code moet zoeken in de vieuws map van mijn project.
+
+```Server.js
+// Hiermee zeg je dat de server de ejs template engine moet gebruiken
+// De ejs template engine zorgt ervoor dat je dynamische html pagina's kunt maken
+app.set('view engine', 'ejs')
+// De server zoekt de ejs bestanden in de views map
+app.set('views', './views')
+```
+
+
