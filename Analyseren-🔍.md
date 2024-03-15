@@ -44,23 +44,23 @@ De bewaarde huizen pagina heeft potentie voor een betere gebruikerservsring. Het
 
 Het einde van de sprint is benaderd en ik tijdens de sprint review bij Funda feedback ontvangen. Dit heeft  me inzicht gegeven en geholpen om mijn applicatie te verbeteren. Hier is een samenvatting van de feedback die ik heb ontvangen:
 
-1. <Beter indelen van ruimtegebruik:>
+1.` Beter indelen van ruimtegebruik:`
 
 De ruimte op de pagina moet beter worden gebruikt. De banner is te groot, waardoor gebruikers moeten scrollen om actie te ondernemen. Dit kan worden verbeterd door de lay out te heroverwegen en prioriteit te geven aan acties.
 
-2. <Gebruik van huisstijl:>
+2. `Gebruik van huisstijl:`
 
 Het is positief opgemerkt dat ik me goed heb gehouden aan de Funda merkidentiteit en dat ik de huisstijl goed heb toegepast. 
 
-3. <Functionaliteit toevoegen:>
+3. `Functionaliteit toevoegen:`
 
 De volgende stap in mijn proces is om na te denken over hoe gebruikers daadwerkelijk huizen aan een lijst kunnen toevoegen. Nu heb ik alleen een begin gemaakt met een form om lijsten aan te maken.  Verder vonden ze de sectie die ik heb gemaakt voor het aanmaken van lijsten goed. 
 
-5. <Focus op favorietenpagina:>
+5.` Focus op favorietenpagina:`
 
 In plaats van te focussen op de pagina met details, is het handiger om aandacht te besteden aan de favorieten pagina. Dit is waar het meeste verandering in kan komen en ruimte voor nieuwe ideeën.
 
-6. <Prioriteiten stellen:>
+6.` Prioriteiten stellen:`
 
 Het is belangrijk om prioriteiten te stellen tijdens dit project. Zo zorg je voor een goed werkende functionaliteit in plaats van alles tegelijk te doen.
 
