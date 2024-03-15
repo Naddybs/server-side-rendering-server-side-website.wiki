@@ -35,8 +35,37 @@ Tijdens de briefing hebben we een overzicht gemaakt van hoe de nieuwe website er
 De bewaarde huizen pagina heeft potentie voor een betere gebruikerservsring. Het doel is om de pagina te herontweroen, zodat gebruikers aangepaste beoordelingspunten kunnen toevoegen, kunnen samenwerken met anderen bij het selecteren van huizen, en meer controle te hebben over hun favoriete huizen.
 
 
-### Geplande aanpak: Terugkoppeling opdrachtgever
+##  Geplande aanpak: Terugkoppeling opdrachtgever
 
 
+> 14-03-2024
+
+### Sprint review Funda: Feedback en reflectie
+
+Het einde van de sprint is benaderd en ik tijdens de sprint review bij Funda feedback ontvangen. Dit heeft  me inzicht gegeven en geholpen om mijn applicatie te verbeteren. Hier is een samenvatting van de feedback die ik heb ontvangen:
+
+1. <Beter indelen van ruimtegebruik:>
+
+De ruimte op de pagina moet beter worden gebruikt. De banner is te groot, waardoor gebruikers moeten scrollen om actie te ondernemen. Dit kan worden verbeterd door de lay out te heroverwegen en prioriteit te geven aan acties.
+
+2. <Gebruik van huisstijl:>
+
+Het is positief opgemerkt dat ik me goed heb gehouden aan de Funda merkidentiteit en dat ik de huisstijl goed heb toegepast. 
+
+3. <Functionaliteit toevoegen:>
+
+De volgende stap in mijn proces is om na te denken over hoe gebruikers daadwerkelijk huizen aan een lijst kunnen toevoegen. Nu heb ik alleen een begin gemaakt met een form om lijsten aan te maken.  Verder vonden ze de sectie die ik heb gemaakt voor het aanmaken van lijsten goed. 
+
+5. <Focus op favorietenpagina:>
+
+In plaats van te focussen op de pagina met details, is het handiger om aandacht te besteden aan de favorieten pagina. Dit is waar het meeste verandering in kan komen en ruimte voor nieuwe ideeën.
+
+6. <Prioriteiten stellen:>
+
+Het is belangrijk om prioriteiten te stellen tijdens dit project. Zo zorg je voor een goed werkende functionaliteit in plaats van alles tegelijk te doen.
+
+**Reflectie:**
+
+De feedback die ik heb omtvangen biedt waardevolle inzichten in hoe ik mijn applicatie kan verbeteren voor een betere gebruikerservaring. Door de bovenstaande feedback mee te nemen en te verwerken kan ik uiteindelijk een meer gebruiksvriendelijke en effectieve applicatie bouwen die ook voldoet aan de daadwerkelijke eisen van de behoeften van de gebruikers.
 
 
