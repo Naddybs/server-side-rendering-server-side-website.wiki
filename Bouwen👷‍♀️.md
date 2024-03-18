@@ -138,8 +138,29 @@ Hier importeer je de fetchjson functie it het fetch-json.js bestand, in de helpe
 // Deze functie haalt data op van een API en zet het om naar een json object
 import fetchJson from './helpers/fetch-json.js'
 ```
+### API URL definieren
+Hiermee definieer je als constante variable de API URL waaruit je de Json gegevens gaat fetchen
+```Server.js
 
+// Hiermee maak je een constante variabele aan met de url van de API
+// Deze url bevat de data die je wilt ophalen
+const apiUrl = 'https://fdnd-agency.directus.app/items/f_houses';
 
+```
+### Index renderen (met data)
+Nu de data van de API is opgehaald, kan je deze gebruiken in de renderfunctie van de indexpagina. Hier stuur je de 'index.ejs' pagina terug naar de client, samen met de opgehaalde data van de API. Deze data wordt doorgegeven als een object genaamd houses. De client zal de HTML pagina ontvangen en de opgehaalde data kunnen zien.
+
+```Server.js
+// Hiermee render je de index.ejs pagina
+// De server stuurt de index.ejs pagina terug naar de client, de client ontvangt de pagina en ziet de html en css
+// De client ziet de data van de API in de html pagina
+app.get('/', function (req, res) {
+    fetchJson(apiUrl).then((apiData) => {
+        // Stuur de index.ejs pagina terug naar de client, samen met de opgehaalde data van de API
+        res.render('index', { houses: apiData });
+    });
+});
+```
 
 
 
