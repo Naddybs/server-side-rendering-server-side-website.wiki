@@ -164,11 +164,30 @@ app.get('/', function (req, res) {
 ## Index.ejs en CSS styling
 De index.ejs template wordt gebruikt om de HTML structuur van de pagina te definiëren, waarbij EJS wordt gebruikt om dynamische inhoud in te voegen.
 
-`<% ... %>:` Dit is een EJS kenmerk dat wordt gebruikt om JavaScript code binnen je HTML in te sluiten. Alles tussen <% en %> wordt geïnterpreteerd als JavaScript code, maar wordt niet rechtstreeks weergegeven op de pagina.
+`<% ... %>:` Dit is een EJS kenmerk dat wordt gebruikt om JavaScript code binnen je HTML in te sluiten. Alles tussen `<%` en `%>` wordt geïnterpreteerd als JavaScript code, maar wordt niet rechtstreeks weergegeven op de pagina.
+
+
+```Server.js
+<section class="bewaarde-huizen">
+<h2> Algemeen bewaarde huizen</h2>
+<main class="houses">
+    <% houses.forEach(function(house) { %>
+```
+* 
+`<%= ... %>:` Dit is ook een EJS kenmerk, maar het wordt gebruikt om variabelen weer te geven binnen je HTML. Het zal de waarde van de variabele op die positie in de pagina invoegen.
+* De JavaScript functie forEach() wordt gebruikt om door elk element in de houses array te loopen. Voor elk huis wordt dan de code binnen de {...} uitgevoerd.
+
+
+```Server.js
+ <section class="house">
+        <img src="https://fdnd-agency.directus.app/assets/<%= house.poster_image %>">
+```
+* Dit is een HTML img tag die wordt gebruikt om een afbeelding van het huis weer te geven. De src waarde wordt dynamisch ingevuld met de waarde van house.poster_image.
 
 
 
-<%= ... %>: Dit is ook een EJS kenmerk, maar het wordt gebruikt om variabelen weer te geven binnen je HTML. Het zal de waarde van de variabele op die positie in de pagina invoegen.
+
+
 
 ```Server.js
 
