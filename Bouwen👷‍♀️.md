@@ -164,6 +164,12 @@ app.get('/', function (req, res) {
 ## Index.ejs en CSS styling
 De index.ejs template wordt gebruikt om de HTML structuur van de pagina te definiëren, waarbij EJS wordt gebruikt om dynamische inhoud in te voegen.
 
+`<% ... %>:` Dit is een EJS kenmerk dat wordt gebruikt om JavaScript code binnen je HTML in te sluiten. Alles tussen <% en %> wordt geïnterpreteerd als JavaScript code, maar wordt niet rechtstreeks weergegeven op de pagina.
+
+
+
+<%= ... %>: Dit is ook een EJS kenmerk, maar het wordt gebruikt om variabelen weer te geven binnen je HTML. Het zal de waarde van de variabele op die positie in de pagina invoegen.
+
 ```Server.js
 
 <section class="bewaarde-huizen">
