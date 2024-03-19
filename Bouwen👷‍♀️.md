@@ -162,6 +162,38 @@ app.get('/', function (req, res) {
 });
 ```
 ## Index.ejs en CSS styling
+De index.ejs template wordt gebruikt om de HTML structuur van de pagina te definiëren, waarbij EJS wordt gebruikt om dynamische inhoud in te voegen.
+
+```Server.js
+
+<section class="bewaarde-huizen">
+<h2> Algemeen bewaarde huizen</h2>
+<main class="houses">
+    <% houses.forEach(function(house) { %>
+        <section class="house">
+        <img src="https://fdnd-agency.directus.app/assets/<%= house.poster_image %>">
+        <article>
+
+            <div class="house-info">
+                <div class="house-heading">
+                    <h3><%= house.street %></h3>
+                    <h3><%= house.house_nr %></h3>
+                    <h3><%= house.nr_addition %></h3>
+                </div>
+                <div class="house-location">
+                    <p><%= house.postal_code %></p>
+                    <p><%= house.city %></p>
+                </div>
+                
+                <p id="price">€<%= house.price %></p>
+            <div class="house-details">
+                <p><%= house.m2 %></p>
+                <p><%= house.rooms %></p>
+            </div>
+        </article>
+        </section>
+    <% }) %>       
+```
 
 
 
