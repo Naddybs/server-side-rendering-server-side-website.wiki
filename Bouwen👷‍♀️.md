@@ -182,21 +182,12 @@ De index.ejs template wordt gebruikt om de HTML structuur van de pagina te defin
  <section class="house">
         <img src="https://fdnd-agency.directus.app/assets/<%= house.poster_image %>">
 ```
-* Dit is een HTML img tag die wordt gebruikt om een afbeelding van het huis weer te geven. De src waarde wordt dynamisch ingevuld met de waarde van house.poster_image.
-
-
-
+* Dit is een HTML img tag die wordt gebruikt om een afbeelding van het huis weer te geven. De src waarde wordt dynamisch ingevuld met de gegevens die ik heb opgehaald uit de API met de waarde van house.poster_image.
+* Voor elke bewaarde huis wordt de afbeeldings URL opgehaald en toegevoegd aan de img tag.
 
 
 
 ```Server.js
-
-<section class="bewaarde-huizen">
-<h2> Algemeen bewaarde huizen</h2>
-<main class="houses">
-    <% houses.forEach(function(house) { %>
-        <section class="house">
-        <img src="https://fdnd-agency.directus.app/assets/<%= house.poster_image %>">
         <article>
 
             <div class="house-info">
@@ -216,10 +207,17 @@ De index.ejs template wordt gebruikt om de HTML structuur van de pagina te defin
                 <p><%= house.rooms %></p>
             </div>
         </article>
-        </section>
     <% }) %>       
 ```
+*` <h3><%= house.street %></h3>, <h3><%= house.house_nr %></h3>, enz.:` Hier wordt EJS gebruikt om verschillende details van de woning weer te geven, zoals de straatnaam, huisnummer, enz. Deze details worden ingevuld met de werkelijke gegevens van elke woning in de lijst.
+*` <p id="price">€<%= house.price %></p>:` Hier wordt de prijs van de woning toegevoegd, voorafgegaan door het eurosymbool. De prijs wordt ingevuld met de werkelijke prijsgegevens van elke woning.
 
+<div class="house-details">: Binnen deze div voegen we extra details toe over de woning, zoals de oppervlakte en het aantal kamers. Deze details worden ingevuld met de werkelijke gegevens van elke woning.
+
+</section>: Hier sluiten we de sectie voor één specifieke woning af.
+
+<% }) %>: Hier sluiten we de forEach-lus af die begon bij <% houses.forEach(function(house) { %>. Dit betekent dat we klaar zijn met het doorlopen van elke woning in de lijst.
+* 
 
 
 
