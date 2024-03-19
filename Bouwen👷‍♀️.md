@@ -161,6 +161,7 @@ app.get('/', function (req, res) {
     });
 });
 ```
+## Index.ejs en CSS styling
 
 
 
