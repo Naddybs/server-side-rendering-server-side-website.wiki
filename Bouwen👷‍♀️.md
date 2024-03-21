@@ -209,15 +209,11 @@ De index.ejs template wordt gebruikt om de HTML structuur van de pagina te defin
         </article>
     <% }) %>       
 ```
-*` <h3><%= house.street %></h3>, <h3><%= house.house_nr %></h3>, enz.:` Hier wordt EJS gebruikt om verschillende details van de woning weer te geven, zoals de straatnaam, huisnummer, enz. Deze details worden ingevuld met de werkelijke gegevens van elke woning in de lijst.
-*` <p id="price">€<%= house.price %></p>:` Hier wordt de prijs van de woning toegevoegd, voorafgegaan door het eurosymbool. De prijs wordt ingevuld met de werkelijke prijsgegevens van elke woning.
+*` <h3><%= house.street %></h3>, <h3><%= house.house_nr %></h3>, enz.:`
+*  Hier wordt EJS gebruikt om verschillende details van de woning weer te geven, zoals de straatnaam, huisnummer, enz. Deze details worden ingevuld met de werkelijke gegevens van elke woning in de lijst.
 
-<div class="house-details">: Binnen deze div voegen we extra details toe over de woning, zoals de oppervlakte en het aantal kamers. Deze details worden ingevuld met de werkelijke gegevens van elke woning.
+* `<% }) %>:` De forEach loop wordt hier afesloten die begon bij `<% houses.forEach(function(house) { %>.` Dit betekent dat het klaar is met het doorlopen van elke woning in de lijst.
 
-</section>: Hier sluiten we de sectie voor één specifieke woning af.
-
-<% }) %>: Hier sluiten we de forEach-lus af die begon bij <% houses.forEach(function(house) { %>. Dit betekent dat we klaar zijn met het doorlopen van elke woning in de lijst.
-* 
 
 
 
