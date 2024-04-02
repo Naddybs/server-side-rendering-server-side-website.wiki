@@ -27,3 +27,7 @@ Ik heb drie gebruikerstests uitgevoerd om feedback te verzamelen over de favorie
 
 3. **Koen:**
 * Koen vond het duidelijk waar hij zich bevond en begreep dat het een overzicht van bewaarde huizen was. Hij merkte op dat hoewel je lijsten kon aanmaken, dit nog niet functioneel was door het ontbreken van klikbare elementen. Hij vond het ontwerp er goed uitzien, mooi vormgegeven en duidelijk voor wat het op dat moment was.
+
+## code design review
+
+
