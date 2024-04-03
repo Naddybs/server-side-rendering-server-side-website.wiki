@@ -7,7 +7,7 @@ In de testfase van dit project heb ik de functionaliteit en de gebruikersinterfa
 Om mijn vernieuwde versie van de funda favorieten huizen pagina te testen, heb ik eerst een server opgezet en gestart. Dit omvatte het ontwerpen en bouwen van de server, het configureren ervan en het starten van de server. Tijdens de testfase heb ik constant commando's uitgevoerd in de terminal om de serverte starten en eventuale errors op te vangen en op te lossen.
 
 ***
-
+> 7-03-2024
 
 ### User tests
 Ik heb drie gebruikerstests uitgevoerd om feedback te verzamelen over de favorieten pagina. Hierbij heb ik algemene vragen gesteld om inzicht te krijgen van hoe de gebruikers het ervaren.
@@ -16,7 +16,7 @@ Ik heb drie gebruikerstests uitgevoerd om feedback te verzamelen over de favorie
 * Snap je waar je bevindt en kan je goed navigeren door de pagina heen.
 
 ***
-> 7-03-2024
+
 ### Feedback van gebruikerstesten
 
 1. **Sammy:**
