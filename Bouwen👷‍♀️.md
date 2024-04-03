@@ -2,7 +2,7 @@
 > 06/03/2024 server sucesvol starten en alle bestanden goed toevoegen.
 > 07/03/2024 data fetchen uit api, renderen in html en displayen met html + eerste opzet layout.
 
-
+> 04-03-2024
 
 ### Code conventies
 <details>
@@ -44,7 +44,7 @@
 </details>
 
 ***
-
+> 05-03-2024
 ## Server opzetten en starten in Node
 
 In deze fase leer ik meer over de basisprincipes van het maken van een webserver met behulp van Express en de EJS template engine. Ik ga stap voor stap uitleggen hoe ik een server heb opgezet.
@@ -97,7 +97,7 @@ app.listen(app.get('port'), function () {
 
 
 ***
-
+> 06-03-2024
 ### Instellen van de EJS template engine
 * Met deze code vertel je de server om EJS te gebruiken als de template engine. Dit houdt in dat je dynamische HTML paginas kan maken met gebruik van variabelen. 
 * Vervolgens specificeer je de map waarin de EJS bestanden worden opgeslagen. Je stelt dus in dat de server de bestanden met EJS code moet zoeken in de vieuws map van mijn project.
@@ -127,7 +127,7 @@ app.get('/', function (req, res) {
 });
 ```
 ***
-
+> 07-03-2024
 ### Data ophalen uit een API
 
 ### Importeren van de fetch.json functie
