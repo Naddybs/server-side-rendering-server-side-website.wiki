@@ -16,7 +16,7 @@ Ik heb drie gebruikerstests uitgevoerd om feedback te verzamelen over de favorie
 * Snap je waar je bevindt en kan je goed navigeren door de pagina heen.
 
 ***
-
+> 7-03-2024
 ### Feedback van gebruikerstesten
 
 1. **Sammy:**
@@ -28,6 +28,7 @@ Ik heb drie gebruikerstests uitgevoerd om feedback te verzamelen over de favorie
 3. **Koen:**
 * Koen vond het duidelijk waar hij zich bevond en begreep dat het een overzicht van bewaarde huizen was. Hij merkte op dat hoewel je lijsten kon aanmaken, dit nog niet functioneel was door het ontbreken van klikbare elementen. Hij vond het ontwerp er goed uitzien, mooi vormgegeven en duidelijk voor wat het op dat moment was.
 
+> 08-03-2024
 ## code design review
 Ik heb een code design review gehouden met mijn teamgenoten bij Funda.
 
