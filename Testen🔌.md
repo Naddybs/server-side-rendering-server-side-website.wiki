@@ -29,5 +29,18 @@ Ik heb drie gebruikerstests uitgevoerd om feedback te verzamelen over de favorie
 * Koen vond het duidelijk waar hij zich bevond en begreep dat het een overzicht van bewaarde huizen was. Hij merkte op dat hoewel je lijsten kon aanmaken, dit nog niet functioneel was door het ontbreken van klikbare elementen. Hij vond het ontwerp er goed uitzien, mooi vormgegeven en duidelijk voor wat het op dat moment was.
 
 ## code design review
+Ik heb een code design review gehouden met mijn teamgenoten bij Funda.
+
+**resultaten en reflectie:**
+
+Tijdens de code design review werd vastgesteld dat de servercode goed was geïmplementeerd en het is mij ook gelukt om data op te halen en te renderen in de index. 
+
+**HTML structuur:**
+
+Een belangrijk punt dat naar voren kwam tijdens de review was het gebruik van niet standaard HTML elementen, zoals een element genaamd 'container', dat niet bestaat in de HTML. Ookal werkte het wel, het bestaat niet.
+
+Daarnaast werd opgemerkt dat ik onnodige secties heb gebruikt in de HTML structuur. Hoewel dit geen technische fout is, kan het de semantiek van de HTML verbeteren door de structuur beter af te stemmen.
+
+
 
 
