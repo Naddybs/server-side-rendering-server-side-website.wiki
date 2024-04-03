@@ -1,6 +1,3 @@
-> 05/03/2024 Server opzetten en starten
-> 06/03/2024 server sucesvol starten en alle bestanden goed toevoegen.
-> 07/03/2024 data fetchen uit api, renderen in html en displayen met html + eerste opzet layout.
 
 > 04-03-2024
 
